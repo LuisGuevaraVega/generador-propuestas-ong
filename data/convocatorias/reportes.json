@@ -1,6 +1,308 @@
 {
  "reports": [
   {
+   "date": "2026-12-12",
+   "summary": "Sábado con 2 oportunidades nuevas (REDINFOR, 11 dic): una consultoría para mujeres de ollas comunes en Lima abierta a persona jurídica (cierra el domingo 20 dic, 23:59) y la evaluación de medio término de Generacciones de Solidaridad (cierra el miércoles 16 dic, 12:00). Urgentes: World Vision Cusco, control de calidad para la Cooperativa Tikary, el lunes 14 dic; y CESAL, evaluación final en Apurímac (S/ 30.000), el martes 15 dic. Siguen CESAL marketing (25 dic, TdR ya leído), Rainforest Alliance (31 dic) y otras 5 sin fecha o permanentes.",
+   "items": [
+    {
+     "title": "Consultoría especializada para el control de calidad y fortalecimiento de capacidades en artesanía textil de la Cooperativa Tikary (solicitud 4481901)",
+     "isNew": false,
+     "donor": "World Vision Perú (Cusco); proyecto no nombrado en el RFP; publicado en COEECI el 5 dic",
+     "type": "Consultoría / solicitud de propuestas a proveedores (elegibilidad por confirmar)",
+     "amount": "No indicado (propuesta en soles, impuestos incluidos, en el formato de cotización); pagos de 50% y 50% del monto contratado por producto",
+     "eligibility": "(Elegibilidad por confirmar: pide CV y también ficha RUC con DNI del representante legal, lo que sugiere que admite empresa; trabaja solo con proveedores precalificados, y los nuevos deben pedir los requisitos por correo.) Profesional en artesanía textil o gestión artesanal, o ingeniería industrial o textil, o diseño textil o de moda; 2+ años en control de calidad textil; experiencia con asociaciones de artesanas o cooperativas y en capacitación a adultos rurales; conocimiento de productos de alpaca y mercados especializados.",
+     "topic": "Fortalecimiento de una cooperativa de artesanas (4 submarcas) y formación de 8 promotoras de calidad para vender en tiendas de Lima y mercados nacionales e internacionales (articulación comercial, cooperativas, mujeres emprendedoras)",
+     "scope": "Cusco",
+     "deadline": "2026-12-14",
+     "deadlineNote": "URGENTE: cierra el lunes 14 dic 2026 (hora no indicada; enviar el domingo 13 o temprano el lunes), en 2 días. El plazo de consultas ya venció (10 dic). Entrevista el 15 dic; inicio entre el 17 y el 21 dic, previa homologación. Enviar tres PDF a eliana_cacha_torres@wvi.org con asunto «4481901_ CONSULTORÍA ESPECIALIZADA PARA EL CONTROL DE CALIDAD_CUSCO»: CV documentado, propuesta técnica (metodología, equipo y plan de trabajo) y propuesta económica en el Anexo 1; además ficha RUC, DNI del representante legal, código de conducta y política de salvaguarda firmados. No se había detectado en reportes anteriores.",
+     "why": "Organización prioritaria y tema afín (cooperativa de mujeres artesanas, calidad y articulación comercial). Solo conviene si el equipo suma a un especialista en textil o alpaca; el equipo aportaría la parte de capacitación y gestión.",
+     "linkedin": false,
+     "links": [
+      {
+       "label": "RFP (PDF en COEECI)",
+       "url": "https://coeeci.org.pe/uploads/media/2026/12/7c2b396c81d49b6652dc9d6b974a1409.pdf",
+       "linkedin": false
+      },
+      {
+       "label": "Formato de cotización (.xlsx en COEECI)",
+       "url": "https://coeeci.org.pe/uploads/media/2026/12/5cd042438470c01b45609a68c9d3c454.xlsx",
+       "linkedin": false
+      },
+      {
+       "label": "Ficha en COEECI (fuente: agregador)",
+       "url": "https://coeeci.org.pe/oferta/consultoria-especializada-para-control-de-calidad-y-fortalecimiento-de-capacidades-en-artesania-textil",
+       "linkedin": false
+      }
+     ]
+    },
+    {
+     "title": "Consultoría: evaluación externa final del programa «Mejora de la producción sostenible y la capacidad de emprendimiento e innovación de las familias productoras de las cadenas de valor de la quinua y palta, Apurímac, Perú»",
+     "isNew": false,
+     "donor": "CESAL Perú, con financiamiento de la Generalitat Valenciana (expediente SOLPCD/2023/0129); socios CEDES y Agromercado; publicado en COEECI y en REDINFOR (3 dic)",
+     "type": "Consultoría para firma, equipo evaluador u ONG (evaluación final)",
+     "amount": "S/ 30.000 a todo costo (impuestos, viáticos y desplazamientos incluidos); pagos de 30%, 30% y 40% del monto contratado",
+     "eligibility": "Pueden postular empresas consultoras, evaluadores/as independientes u ONG. Un miembro del equipo debe acreditar 5+ evaluaciones intermedias o finales de proyectos de cooperación (3+ en Perú); otro, 3+ años en desarrollo rural o DEL; se valora 2+ años con la Cooperación Española y formación en métodos de investigación social. Evaluación: 50 puntos perfil del equipo y 50 propuesta metodológica.",
+     "topic": "Evaluación final de un programa de cadenas de valor, competitividad e inclusión financiera con 1.284 productores de quinua y palta en 28 organizaciones (asociaciones, cooperativas, MIPYME) y la Agencia Regional de Desarrollo",
+     "scope": "Apurímac: provincias de Abancay, Aymaraes y Andahuaylas (9 distritos), con trabajo de campo",
+     "deadline": "2026-12-15",
+     "deadlineNote": "URGENTE: cierra el martes 15 dic 2026 (el TdR no indica hora; enviar como muy tarde el lunes 14), en 3 días. El plazo de consultas ya venció (10 dic). Enviar a carmen.forlenza@cesal.org: carta de expresión de interés fechada y firmada, oferta técnica (propuesta metodológica, matriz de evaluación, cronograma, CV del equipo con sustentos y Anexo 1 de experiencia) y oferta económica en documento aparte, en soles, firmada y con sello si es equipo. Ejecución de 40 días. Sigue publicada en COEECI pág. 1.",
+     "why": "Encaja de lleno con el equipo: evaluación de un programa de DEL y cadenas de valor con cooperativas y asociaciones de productores, abierta expresamente a empresas consultoras y ONG, con presupuesto conocido.",
+     "linkedin": false,
+     "links": [
+      {
+       "label": "TdR (PDF en COEECI)",
+       "url": "https://coeeci.org.pe/uploads/media/2026/12/4951da473b5b6803e75cf972d2ed0859.pdf",
+       "linkedin": false
+      },
+      {
+       "label": "Ficha en COEECI (fuente: agregador)",
+       "url": "https://coeeci.org.pe/oferta/consultoria-para-evaluacion-externa-final-de-programa",
+       "linkedin": false
+      },
+      {
+       "label": "Aviso en REDINFOR (fuente: agregador)",
+       "url": "https://redinfor.com.pe/portal/2026/12/03/peru-consultoria-para-evaluacion-externa-final-del-programa-mejora-de-la-produccion-sostenible-y-la-capacidad-de-emprendimiento-e-innovacion-de-las-familias-productoras-de-las-cadenas-de-valor-de/",
+       "linkedin": false
+      }
+     ]
+    },
+    {
+     "title": "Consultoría: evaluación de medio término del proyecto «Generacciones» (mujeres pallaqueras y juventudes en la minería artesanal y de pequeña escala)",
+     "isNew": true,
+     "donor": "Solidaridad (Solidaridad Network); donante no indicado; publicado en REDINFOR el 11 dic",
+     "type": "Consultoría para equipo evaluador multidisciplinario (evaluación de medio término)",
+     "amount": "No indicado (ver TdR)",
+     "eligibility": "(Elegibilidad por confirmar: se dirige a «prestadores postulantes» y exige un equipo multidisciplinario, pero no dice si admite persona jurídica.) Formación en ciencias sociales, economía, ingeniería o afines (posgrado deseable); 5+ años evaluando proyectos de desarrollo, de preferencia de cooperación; 5+ años en métodos mixtos; conocimiento de MAPE, formalización, protección social, seguridad ocupacional y enfoques de género, juventudes e interseccionalidad.",
+     "topic": "Evaluación (pertinencia, eficacia, eficiencia, sostenibilidad y enfoques) de un proyecto con organizaciones de mujeres pallaqueras y jóvenes: formalización, protección social e inclusión económica",
+     "scope": "Perú, sector de minería artesanal y de pequeña escala (zonas según el TdR)",
+     "deadline": "2026-12-16",
+     "deadlineNote": "URGENTE: cierra el miércoles 16 dic 2026 a las 12:00 (sin prórroga), en 4 días. Enviar a lucia.hidalgo@solidaridadnetwork.org con copia a zully.martinez@solidaridadnetwork.org, asunto «Evaluación de Medio Término del Proyecto Generacciones». El aviso no lista los documentos: revisar el TdR en Google Drive (no se pudo leer desde aquí). (Fuente: REDINFOR; verificar con Solidaridad.)",
+     "why": "Evaluación de medio término que pide equipo multidisciplinario y métodos mixtos, el fuerte del equipo en M&E; el encaje temático es parcial (inclusión económica de mujeres y jóvenes en la MAPE).",
+     "linkedin": false,
+     "links": [
+      {
+       "label": "Aviso en REDINFOR (fuente: agregador; verificar en la fuente original)",
+       "url": "https://redinfor.com.pe/portal/2026/12/11/peru-consultoria-evaluacion-de-medio-termino-proyecto-generacciones/",
+       "linkedin": false
+      },
+      {
+       "label": "TdR (Google Drive)",
+       "url": "https://drive.google.com/file/d/17oXR4VQizfK_N9mHrClHCVAEzaZK6TTA/view?usp=sharing",
+       "linkedin": false
+      }
+     ]
+    },
+    {
+     "title": "Consultoría: fortalecimiento del liderazgo comunitario y la gestión organizacional y financiera de mujeres de comedores populares y ollas comunes, y evaluación de resultados finales",
+     "isNew": true,
+     "donor": "Convocante no nombrado en el aviso (la etiqueta de REDINFOR menciona a FH Perú, por confirmar); publicado en REDINFOR el 11 dic",
+     "type": "Consultoría para prestador de servicios, persona natural o jurídica (capacitación y evaluación)",
+     "amount": "No indicado (propuesta económica del postulante)",
+     "eligibility": "Pide CV o brochure documentado, RUC, DNI y documentos de representación legal «si aplica», así que admite persona jurídica. Título en trabajo social, psicología social o comunitaria, sociología, administración, ciencias sociales o afines; 5+ años en fortalecimiento organizacional, liderazgo comunitario o empoderamiento de mujeres; experiencia con organizaciones de base (de preferencia comedores y ollas), capacitación en gestión administrativa y financiera comunitaria, metodologías participativas y monitoreo, evaluación y sistematización; deseable salvaguarda y género.",
+     "topic": "Gestión organizacional y financiera (educación financiera aplicada) y liderazgo de mujeres de comedores populares y ollas comunes, más la evaluación de resultados finales del proyecto",
+     "scope": "Lima: San Juan de Lurigancho, San Juan de Miraflores y Villa María del Triunfo",
+     "deadline": "2026-12-20",
+     "deadlineNote": "Propuestas hasta el domingo 20 dic 2026 a las 23:59, en 8 días. Enviar CV o brochure documentado, propuesta técnica (metodología detallada) y económica, y RUC, DNI y representación legal al contacto que figura en el TdR, con asunto «OLLAS COMUNES + [nombre]». (Fuente: REDINFOR; el TdR en Google Drive no se pudo leer desde aquí, verificar convocante y correo.)",
+     "why": "Mujeres en situación vulnerable, gestión financiera comunitaria y evaluación final en Lima: combina capacitación y M&E, sin viajes y abierta a empresa consultora.",
+     "linkedin": false,
+     "links": [
+      {
+       "label": "Aviso en REDINFOR (fuente: agregador; verificar en la fuente original)",
+       "url": "https://redinfor.com.pe/portal/2026/12/11/peru-consultoria-para-el-fortalecimiento-del-liderazgo-comunitario-gestion-organizacional-y-financiera-de-mujeres-de-comedores-populares-y-ollas-comunes-y-evaluacion-de-resultados-finales/",
+       "linkedin": false
+      },
+      {
+       "label": "TdR (Google Drive)",
+       "url": "https://drive.google.com/file/d/1kXO0rZ30E8NHj-RNdGKxEA2_WEvAdEY4/view?usp=sharing",
+       "linkedin": false
+      }
+     ]
+    },
+    {
+     "title": "Consultoría: programa de capacitación en gestión comercial y marketing para el equipo técnico del CITE Agroindustrial Apurímac (cadenas de palta y quinua)",
+     "isNew": false,
+     "donor": "CESAL Perú, en el proyecto «Economía circular y transformación tecnológica de las MIPYMES y organizaciones de productores de quinua y palta en Apurímac», financiado por la AEXCID (Junta de Extremadura); publicado en REDINFOR (10 dic) y en COEECI",
+     "type": "Consultoría para consultor o equipo consultor (elegibilidad por confirmar)",
+     "amount": "No fijado: se define según la propuesta económica, a todo costo (honorarios, viáticos, seguros, impuestos); pagos de 15%, 20% y 65% del monto contratado contra los productos 1, 2 y 3",
+     "eligibility": "(Elegibilidad por confirmar: el TdR, ya leído en COEECI, evalúa a «consultor o equipo consultor» pero no dice si admite persona jurídica.) Título en administración, ingeniería industrial, agronegocios, economía o afines (deseable maestría); 3+ años de experiencia general y 2+ en estrategias comerciales, de preferencia agroindustriales; experiencia comprobada en talleres participativos; deseable experiencia con MIPYME, organizaciones agrarias o proyectos de cooperación. Evaluación: CV 20%, propuesta técnica 50% y económica 30%.",
+     "topic": "Diseño y dictado de un programa de capacitación en gestión comercial y marketing para el equipo técnico del CITE Agroindustrial Apurímac, que luego lo replicará con MIPYME de palta y quinua; incluye plan de trabajo, materiales, certificado y una herramienta de diagnóstico de brechas comerciales",
+     "scope": "Apurímac (oficina de CESAL/CITE en Abancay)",
+     "deadline": "2026-12-25",
+     "deadlineNote": "Propuestas hasta el viernes 25 dic 2026 (hora no indicada; es feriado de Navidad, así que conviene enviar antes), en 13 días. Consultas y propuestas a ruth.sinchi@cesal.org: CV con referencias de experiencia similar, propuesta técnica-metodológica y propuesta económica. Ejecución de 22 días calendario desde la firma del contrato.",
+     "why": "Desarrollo empresarial de MIPYME y articulación comercial en cadenas de valor, con el mismo socio (CESAL) y la misma zona que la evaluación final: si el equipo postula a ambas, puede reutilizar diagnóstico y contactos, aunque conviene confirmar que no haya conflicto de interés entre evaluar el programa y prestarle servicios.",
+     "linkedin": false,
+     "links": [
+      {
+       "label": "TdR (PDF en COEECI)",
+       "url": "https://coeeci.org.pe/uploads/media/2026/12/1f3bbdb7ecc779e558a1542c54e20b2a.pdf",
+       "linkedin": false
+      },
+      {
+       "label": "Ficha en COEECI (fuente: agregador)",
+       "url": "https://coeeci.org.pe/oferta/consultoria-en-gestion-comercial-y-marketing",
+       "linkedin": false
+      },
+      {
+       "label": "Aviso en REDINFOR (fuente: agregador)",
+       "url": "https://redinfor.com.pe/portal/2026/12/10/peru-consultoria-programa-capacitacion-en-gestion-comercial-y-marketing/",
+       "linkedin": false
+      }
+     ]
+    },
+    {
+     "title": "Consultoría: asistencia técnica para el levantamiento de la línea base del proyecto de sistemas agroforestales regenerativos de cacao en la región San Martín",
+     "isNew": false,
+     "donor": "Rainforest Alliance, con titulares de certificado (Certificate Holders) de cacao; publicado en REDINFOR el 3 dic",
+     "type": "Consultoría para equipo o empresa consultora (línea de base)",
+     "amount": "No indicado (propuesta financiera a todo costo, en soles)",
+     "eligibility": "Persona natural o jurídica con RUC: consultores individuales, equipos o empresas consultoras. Exige un pool de 8 profesionales (se prefiere 50% mujeres) en agronomía, manejo agroforestal o afines; 3+ años en asistencia técnica productiva o sistemas agroforestales de cacao; experiencia en líneas de base, GIS y apps de recolección de datos; deseable conocimiento de San Martín y comunidades nativas.",
+     "topic": "Línea de base con entrevistas en campo a 3.200 productores de cacao certificados, diagnóstico agroforestal y base de datos para los componentes agroforestal e inclusión financiera",
+     "scope": "San Martín",
+     "deadline": "2026-12-31",
+     "deadlineNote": "Propuestas hasta el jueves 31 dic 2026 (hora no indicada), en 19 días. Un solo PDF por la plataforma «Request for Proposals» de Rainforest Alliance (página de carreras) o por LinkedIn; no se aceptan otras vías. Incluir CV del equipo, propuesta técnica, trabajos previos, 3 referencias recientes y propuesta financiera en soles. (Fuente: REDINFOR; verificar el aviso en la plataforma de Rainforest Alliance.)",
+     "why": "Línea de base grande en una cadena de valor, abierta a empresa consultora y con plazo holgado. El equipo aportaría diseño muestral, gestión de datos y análisis socioeconómico, sumando agrónomos con experiencia en cacao.",
+     "linkedin": false,
+     "links": [
+      {
+       "label": "Aviso en REDINFOR (fuente: agregador; verificar en la fuente original)",
+       "url": "https://redinfor.com.pe/portal/2026/12/03/peru-consultoria-asistencia-tecnica-para-levantamiento-de-linea-base-del-proyecto-de-sistemas-agroforestales-regenerativos-de-cacao-en-la-region-san-martin-peru/",
+       "linkedin": false
+      },
+      {
+       "label": "Postulación en la plataforma de Rainforest Alliance",
+       "url": "https://recruiting.ultipro.com/RAI1015FORES/JobBoard/7a1c3d86-f0fa-4e0e-a501-dcfedd4f7d8c/OpportunityDetail?opportunityId=21879441-88ac-4931-8320-233133b96774",
+       "linkedin": false
+      }
+     ]
+    },
+    {
+     "title": "Consultoría: estudios de viabilidad y de mercado para iniciativas de valor agregado (café tostado y molido) con enfoque inclusivo e intergeneracional – proyecto «Preparando un futuro justo con café sostenible»",
+     "isNew": false,
+     "donor": "CLAC – Coordinadora Latinoamericana y del Caribe de Pequeños Productores y Trabajadores de Comercio Justo; publicado en REDINFOR el 20 nov",
+     "type": "Consultoría para consultoría/agencia o consultor",
+     "amount": "No indicado (ver TdR)",
+     "eligibility": "El aviso admite consultorías o agencias. Título en economía, agronomía, administración, comercio internacional, agronegocios o afines; 3+ años en estudios de viabilidad y de mercado, planes de negocio y proyectos de inversión agropecuarios; experiencia con organizaciones de pequeños productores de café o comercio justo; enfoques de género e inclusión de jóvenes.",
+     "topic": "Planes de negocio y estudios de mercado para el valor agregado de dos organizaciones de pequeños productores de café, con inclusión de mujeres y jóvenes",
+     "scope": "Perú: dos OPP cafetaleras; fase de campo en Rodríguez de Mendoza (Amazonas)",
+     "deadline": "",
+     "deadlineNote": "(Fecha límite de propuestas por confirmar: el aviso sigue sin fecha de propuestas; publicado hace 22 días; las consultas cerraron el 27 nov y el TdR de Google Drive no se puede leer desde aquí.) Si la CLAC no respondió, insistir a marlon.m@clac-comerciojusto.org con copia a adquisiciones@clac-comerciojusto.org, asunto «Estudios de Viabilidad y de Mercado de café-Perú».",
+     "why": "La que mejor encaja por formato: estudio de mercado y planes de negocio con organizaciones de productores, abierto a agencia consultora.",
+     "linkedin": false,
+     "links": [
+      {
+       "label": "TdR (Google Drive)",
+       "url": "https://drive.google.com/file/d/1VHFHjLK0dVtahxXp0X5hCu2Xz6YB8HuO/view?usp=sharing",
+       "linkedin": false
+      },
+      {
+       "label": "Aviso en REDINFOR (fuente: agregador; verificar en la fuente original)",
+       "url": "https://redinfor.com.pe/portal/2026/11/20/peru-consultoria-estudios-de-viabilidad-y-de-mercado-para-iniciativas-de-actividades-productivas-con-enfoque-inclusivo-intergeneracional-en-el-marco-del-proyecto-preparando-un-futuro-justo/",
+       "linkedin": false
+      }
+     ]
+    },
+    {
+     "title": "Consultoría: elaboración de la línea de base del proyecto «Siembra y cosecha de agua: un camino comunitario hacia la seguridad hídrica en los Andes peruanos»",
+     "isNew": false,
+     "donor": "Cáritas Abancay (recibe las propuestas); financiador no indicado; publicado en REDINFOR el 19 nov",
+     "type": "Consultoría para persona natural o jurídica (se valora empresa o equipo consultor)",
+     "amount": "No indicado (presupuesto propuesto por el postulante)",
+     "eligibility": "Personas naturales o jurídicas; se valora empresa o equipo consultor. 3+ años en líneas de base, evaluaciones o investigación aplicada; diseño muestral y análisis cuantitativo; métodos cualitativos; contextos rurales; enfoque de género; quechua cuando sea necesario.",
+     "topic": "Línea de base con familias de pequeños agricultores (acceso al agua y calidad de vida); encaje temático parcial con medios de vida rurales",
+     "scope": "Cuenca de Challhuahuacho (Cotabambas, Apurímac)",
+     "deadline": "",
+     "deadlineNote": "(Fecha límite por confirmar: el aviso no la indica; publicado el 19 nov, hace 23 días.) Enviar CV no documentado, perfil de ejecución y presupuesto a cabancay@caritas.org.pe y antonio.barazorda7@gmail.com o por mesa de partes de Cáritas Abancay; confirmar antes el plazo.",
+     "why": "Línea de base abierta a equipo consultor; el tema es hídrico, así que conviene sumar a un especialista en agua y aportar el diseño muestral y el análisis socioeconómico.",
+     "linkedin": false,
+     "links": [
+      {
+       "label": "TdR (Google Docs)",
+       "url": "https://docs.google.com/document/d/182h4O2pm3Vie3cJXV0HIZJxMn3nkr3U7/edit?usp=sharing&ouid=115402337450976249637&rtpof=true&sd=true",
+       "linkedin": false
+      },
+      {
+       "label": "Aviso en REDINFOR (fuente: agregador; verificar en la fuente original)",
+       "url": "https://redinfor.com.pe/portal/2026/11/19/peru-consultoria-elaboracion-de-la-linea-de-base-proyecto-siembra-y-cosecha-de-agua-un-camino-comunitario-hacia-la-seguridad-hidrica-en-los-andes-peruanos/",
+       "linkedin": false
+      }
+     ]
+    },
+    {
+     "title": "Consultoría: servicio especializado para la mejora de la calidad de la producción de berries (fresa, aguaymanto y arándano)",
+     "isNew": false,
+     "donor": "Asociación Los Andes (según los correos @losandes.org.pe); financiador no indicado; publicado en REDINFOR el 20 nov",
+     "type": "Servicio especializado con personal técnico (elegibilidad por confirmar)",
+     "amount": "No indicado (ver TdR)",
+     "eligibility": "(Elegibilidad por confirmar: el aviso describe el «perfil profesional del personal técnico», lo que sugiere un proveedor con equipo.) Ingeniería agronómica, agrícola, agroindustrial o de industrias alimentarias; 5+ años en proyectos productivos o cadenas agropecuarias; 2+ servicios en berries, calidad y poscosecha, BPA o GLOBALG.A.P.",
+     "topic": "Cadena productiva de berries: estándares de calidad, asistencia técnica en campo y evaluación de cambios en al menos 96 productores",
+     "scope": "Perú (zona del proyecto según TdR; probablemente Cajamarca)",
+     "deadline": "",
+     "deadlineNote": "(Fecha límite por confirmar: el aviso no la indica; publicado el 20 nov, hace 22 días.) Consultas y propuestas a adrian.linares@losandes.org.pe con copia a luz.ramos@losandes.org.pe.",
+     "why": "Asistencia técnica a productores en una cadena de valor; solo conviene si el equipo suma un agrónomo especialista en frutales y aporta la medición de resultados.",
+     "linkedin": false,
+     "links": [
+      {
+       "label": "TdR (Google Drive)",
+       "url": "https://drive.google.com/file/d/15YYAo2KWBKnSMPzin5aj0QaE14_QWb0A/view?usp=sharing",
+       "linkedin": false
+      },
+      {
+       "label": "Aviso en REDINFOR (fuente: agregador; verificar en la fuente original)",
+       "url": "https://redinfor.com.pe/portal/2026/11/20/peru-consultoria-servicio-especializado-para-la-mejora-de-la-calidad-de-la-produccion-de-berries-fresa-aguaymanto-y-arandano/",
+       "linkedin": false
+      }
+     ]
+    },
+    {
+     "title": "Programa APC – Asistencia para Proyectos Comunitarios de Seguridad Humana",
+     "isNew": false,
+     "donor": "Embajada del Japón en el Perú",
+     "type": "Subvención (ventanilla permanente)",
+     "amount": "Hasta 10 millones de yenes por proyecto",
+     "eligibility": "ONG inscritas en APCI, asociaciones sin fines de lucro y gobiernos locales o regionales. No pueden postular empresas.",
+     "topic": "Incluye proyectos generadores de ingresos (equipamiento e infraestructura productiva para asociaciones)",
+     "scope": "Perú",
+     "deadline": "",
+     "deadlineNote": "Recepción todo el año; la evaluación tarda cerca de un año. No financia estudios técnicos, IGV ni gastos administrativos.",
+     "why": "Complemento para financiar el equipamiento de una iniciativa de cadena productiva que el equipo acompañe con una ONG aliada.",
+     "linkedin": false,
+     "links": [
+      {
+       "label": "Programa APC (Embajada del Japón)",
+       "url": "https://www.pe.emb-japan.go.jp/itpr_ja/00_000307.html",
+       "linkedin": false
+      }
+     ]
+    },
+    {
+     "title": "Roster internacional de personas expertas en desarrollo y acción humanitaria (consultores, firmas y ONG)",
+     "isNew": false,
+     "donor": "Fundación Ayuda en Acción",
+     "type": "Registro permanente de proveedores (consultoras, firmas, ONG)",
+     "amount": "Según cada encargo",
+     "eligibility": "Consultores, firmas consultoras y ONG, para diseño de proyectos, evaluaciones y estudios.",
+     "topic": "Desarrollo y acción humanitaria (incluye evaluaciones y estudios de medios de vida y emprendimiento)",
+     "scope": "Países donde trabaja Ayuda en Acción, incluido Perú",
+     "deadline": "",
+     "deadlineNote": "Inscripción abierta sin fecha límite. Hoy tampoco hay consultorías vigentes de Ayuda en Acción en Perú (buscador site:talentclue y DevelopmentAid: solo el estudio de competencias de Lima y Piura, de agosto).",
+     "why": "Registrar a la firma deja al equipo en la lista corta de Ayuda en Acción (organización prioritaria), que publica consultorías con plazos de pocos días.",
+     "linkedin": false,
+     "links": [
+      {
+       "label": "Roster en talentclue (Ayuda en Acción)",
+       "url": "https://empleoayudaenaccion.talentclue.com/en/job/105211201",
+       "linkedin": false
+      }
+     ]
+    }
+   ],
+   "sources": {
+    "checked": "Organizaciones prioritarias: Swisscontact Perú (página de Perú: los mismos 5 PDF, vencidos o puestos; sin convocatorias vigentes); World Vision Perú (worldvision.pe: facilitador e-commerce Cusco, 3 puestos en Lima y una práctica; COEECI: control de calidad Cooperativa Tikary en Cusco, solicitud 4481901, cierra el 14 dic, incluida; la cotización 4470687 de Huancavelica sigue visible pero cerró el 6 dic); CID (buscador, REDINFOR y COEECI: sin avisos); CARE Perú (buscador: solo PDF antiguos de puestos; sin procesos COT2026 vigentes); Ayuda en Acción (buscador site:talentclue y DevelopmentAid: solo el estudio de competencias de agosto; roster incluido); CEDEPAS Norte (pág. 1: nada nuevo; lo último cerró el 10 dic); CESAL (evaluación final y gestión comercial, incluidas; TdR de marketing leído en COEECI); Rainforest Alliance, Cáritas Abancay, CLAC y Los Andes (incluidas); Solidaridad (Generacciones, NUEVA e incluida); Helvetas (PDF de 2026 vía buscador: nada nuevo en tema); Plan International, Welthungerhilfe, Acción contra el Hambre, Heifer, Cuso, CooperAcción, HIAS, Encuentros SJM, Soluciones Prácticas, TechnoServe, COPEME, Rikolto, Save the Children, Asociación UNACEM (búsquedas: sin vigentes en tema). Agregadores: REDINFOR convoca págs. 1–2 (11 dic: Generacciones y ollas comunes, NUEVAS e incluidas; catador de café instructor, individual; Bolivia y Colombia, fuera del Perú; asistentes y coordinadores, puestos), COEECI pág. 1 (World Vision Cusco y CESAL x2, incluidas; reforzamiento escolar, fuera de tema; resto puestos), bidsfactory Perú (13 avisos: CAF, OIT, BID, C40, ACNUR telefonía; nada en tema abierto a equipos), UNGM (OIT trabajadoras del hogar, individual y vencida), DevelopmentAid vía buscador (CIPCA Alto Piura, de septiembre; Producers Direct, de noviembre: antiguas y sin fecha).",
+    "failed": "Portal de compras de CARE (JavaScript), TdR en Google Drive de Solidaridad, ollas comunes, CLAC, Los Andes y Cáritas Abancay (sin texto legible), plataforma RFP de Rainforest Alliance (no comprobada), plazos de DevelopmentAid y bidsfactory (de pago), Idealist, UN Partner Portal, CEBEM, LinkedIn y Facebook (solo vía buscador, sin publicaciones recientes en tema).",
+    "queries": "\"términos de referencia\" consultoría \"persona jurídica\" emprendimiento OR \"planes de negocio\" OR \"línea de base\" Perú diciembre 2026 · \"request for quotation\" OR \"request for proposals\" Peru livelihoods OR \"socioeconomic integration\" OR \"value chain\" consulting firm December 2026 · site:empleoayudaenaccion.talentclue.com Perú consultoría 2026 · \"CARE Perú\" OR \"Colectivo Integral de Desarrollo\" consultoría \"términos de referencia\" diciembre 2026 · site:linkedin.com/posts consultoría \"términos de referencia\" Perú emprendedores OR mypes OR migrantes diciembre 2026 · Solidaridad \"Generacciones\" evaluación de medio término 2026"
+   }
+  },
+  {
    "date": "2026-12-11",
    "summary": "Viernes con 1 oportunidad nueva: CESAL busca consultor o equipo consultor para un programa de capacitación en gestión comercial y marketing al CITE Agroindustrial Apurímac (cadenas de palta y quinua); cierra el viernes 25 dic. Urgente: la evaluación final de CESAL en Apurímac (S/ 30.000) cierra el martes 15 dic, en 4 días (hora no indicada). La sistematización de CEDEPAS en Barranca cerró ayer y sale del reporte. Siguen la línea de base de cacao de Rainforest Alliance (31 dic) y otras 5 sin fecha o permanentes.",
    "items": [
